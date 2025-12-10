@@ -227,7 +227,7 @@ public class Main {
         int[] densities = {15, 25, 60, 75, 95};
         String[] methods = {"BFS", "DFS"};
         String[] representations = {"matrix", "list"};
-        int iterations = 100;
+        int iterations = 300;
 
         int totalJobs = nodeCounts.length * densities.length * methods.length * representations.length * iterations;
 
